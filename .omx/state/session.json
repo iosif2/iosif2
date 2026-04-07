@@ -1,0 +1,9 @@
+{
+  "session_id": "omx-1775584076799-vi92hr",
+  "started_at": "2026-04-07T17:47:56.813Z",
+  "cwd": "/home/iosif/projects/personal/iosif2",
+  "pid": 4051845,
+  "platform": "linux",
+  "pid_start_ticks": 11538873,
+  "pid_cmdline": "node /run/user/1000/fnm_multishells/4049060_1775584052666/bin/omx --madmax --high"
+}
